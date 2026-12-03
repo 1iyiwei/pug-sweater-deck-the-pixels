@@ -6,10 +6,7 @@ Pug Sweater
 
 \* Elevator pitch
 
-Mao was a pug I cared for whenever a friend traveled.
-He was adorable, clever, and especially fond of eating.
-
-Mao passed away some time ago, and this project is dedicated to his memory.
+Mao was a clever, food-loving pug I cared for while a friend traveled. Though he has passed away, I created this project in his memory — an affectionate fit for the hackathon’s ugly sweater theme.
 
 ## Project Story
 
@@ -35,6 +32,8 @@ We started in Photoshop and used iterative prompts and manual adjustments to bri
 
 A strict Escher-style tiling proved too challenging and domain-specific for the image generator. After many attempts, we settled on a looser motif pattern, and it turned out beautifully.
 
+We also had to work within the limited number of generations, edits, and downloads allowed for a free account. With careful planning, we managed to complete the project.
+
 ### Accomplishments that we're proud of
 
 We created a holiday card featuring a pug wearing a sweater patterned with pug faces, happily seated in front of a delicious meal.
@@ -54,6 +53,10 @@ Photoshop, NanoBanana
 \* "Try it out" links
 
 https://photoshop.adobe.com/id/urn:aaid:sc:US:98c3cb41-1728-449b-b049-07ef9e4ac91d
+
+\* Demo video URL
+
+https://youtu.be/SU1W78nEpxg
 
 ## Additional info
 

@@ -9,12 +9,20 @@ For more details, see the [project submission](docs/submission.md).
   <figcaption>A pug-themed sweater</figcaption>
 </figure>
 
+<br>
 <figure>
   <img src="images/PugSweater.png" alt="A pug wearing a pug-themed sweater">
   <figcaption>A pug wearing a pug-themed sweater</figcaption>
 </figure>
 
+<br>
 <figure>
   <img src="images/PugSweaterDinner.png" alt="A pug wearing a pug-themed sweater while dining">
+  <figcaption>A pug wearing a pug-themed sweater, enjoying a delicious meal</figcaption>
+</figure>
+
+<br>
+<figure>
+  <img src="images/PugSweaterDinner.gif" alt="A pug wearing a pug-themed sweater while dining">
   <figcaption>A pug wearing a pug-themed sweater, enjoying a delicious meal</figcaption>
 </figure>
