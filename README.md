@@ -1,4 +1,6 @@
-#  [Deck the Pixels](https://deckthepixels.devpost.com/)
+# Pug Sweater
+
+Created for [Deck the Pixels](https://deckthepixels.devpost.com/), this Photoshop project combines separately generated Nano Banana layers: an Escher-inspired, pug-faced sweater; a pug character wearing it; and a dining scene featuring the pug enjoying a meal in the sweater.
 
 For more details, see the [project submission](docs/submission.md).
 
